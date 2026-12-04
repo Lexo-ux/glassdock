@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Política de privacidad — GlassDock" data-en="Privacy policy — GlassDock">Política de privacidad — GlassDock</title>
+<meta name="description" content="Política de privacidad de GlassDock / GlassDock privacy policy">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<script src="sitio.js" defer></script>
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca" href="./"><img src="logo.svg" alt="">GlassDock</a>
+    <div class="idioma" role="group" aria-label="Idioma / Language" style="margin-left:auto">
+      <button type="button" data-idioma="es" aria-pressed="true">ES</button>
+      <button type="button" data-idioma="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="documento">
+
+<!-- ======================= ESPAÑOL ======================= -->
+<article data-l="es">
+  <h1>Política de privacidad</h1>
+  <p class="fecha">Última actualización: 3 de diciembre de 2026</p>
+
+  <div class="tarjeta resumen">
+    <strong>En resumen:</strong> GlassDock no tiene cuentas, anuncios ni telemetría, y no recopila datos personales. Todo lo que hace con tu pantalla y tu música ocurre en tu PC y no sale de él. Solo se conecta a internet cuando tú activas o desactivas una clave de GlassDock Pro.
+  </div>
+
+  <h2>1. Quién es responsable</h2>
+  <p>GlassDock es una aplicación para Windows desarrollada de forma independiente. Para cualquier pregunta sobre privacidad, escribe a <a href="mailto:support.lexoux@gmail.com">support.lexoux@gmail.com</a>.</p>
+
+  <h2>2. Qué NO hace GlassDock</h2>
+  <ul>
+    <li>No te pide crear una cuenta ni iniciar sesión.</li>
+    <li>No muestra anuncios ni usa servicios de publicidad o analítica.</li>
+    <li>No envía estadísticas de uso, informes de errores ni capturas a ningún servidor.</li>
+    <li>No vende ni comparte datos con terceros.</li>
+  </ul>
+
+  <h2>3. Activación de GlassDock Pro (única conexión a internet)</h2>
+  <p>Cuando activas o desactivas una clave de licencia, GlassDock se conecta por HTTPS a <code>api.polar.sh</code>, el servicio de <a href="https://polar.sh">Polar</a> que gestiona las licencias. Envía:</p>
+  <table>
+    <tr><th>Dato</th><th>Para qué</th></tr>
+    <tr><td>La clave de licencia que escribiste</td><td>Comprobar que es válida.</td></tr>
+    <tr><td>El identificador de GlassDock en Polar</td><td>Indicar a qué producto pertenece la clave.</td></tr>
+    <tr><td>El nombre de tu PC (máx. 40 caracteres)</td><td>Etiquetar la activación para que puedas reconocer y liberar tus equipos (la clave sirve en hasta 3).</td></tr>
+    <tr><td>El identificador de la activación (solo al desactivar)</td><td>Liberar ese equipo.</td></tr>
+  </table>
+  <p>Como en cualquier conexión a internet, Polar también recibe tu dirección IP. El tratamiento de estos datos por parte de Polar se rige por su <a href="https://polar.sh/legal/privacy-policy">política de privacidad</a>.</p>
+
+  <h2>4. Compra de Pro</h2>
+  <p>El botón "Comprar" abre en tu navegador la página de pago de Polar, que actúa como vendedor (merchant of record). Polar y su procesador de pagos reciben los datos de la compra (correo, país, método de pago) según su propia política. GlassDock no ve ni guarda tus datos de pago. El enlace puede incluir una etiqueta como <code>reference_id=probar-ambiente</code>, que solo indica desde qué función se pulsó "Comprar".</p>
+
+  <h2>5. Lo que se procesa solo en tu PC</h2>
+  <ul>
+    <li><strong>Imagen de la pantalla:</strong> los efectos de cristal, desenfoque, linterna y luz ambiental copian en memoria la zona de la pantalla que hay detrás de la barra (o, con la luz ambiental, el video que estás viendo) para calcular colores. Esas imágenes no se guardan en disco ni se envían a ningún sitio, y se descartan al momento.</li>
+    <li><strong>Música:</strong> la píldora de música y la luz ambiental leen de Windows el título, el artista, la carátula y el estado de reproducción de lo que estás escuchando o viendo. Se usa solo para mostrarlo y no sale del equipo.</li>
+    <li><strong>Lanzador:</strong> busca entre las aplicaciones del menú Inicio y tus archivos recientes de Windows, y cuenta cuántas veces abres cada aplicación para ordenarlas mejor. Ese recuento se guarda en tu PC.</li>
+    <li><strong>Fondo animado:</strong> si usas Wallpaper Engine, GlassDock comprueba si está abierto y toma el color dominante de la pantalla.</li>
+  </ul>
+
+  <h2>6. Archivos que GlassDock guarda en tu PC</h2>
+  <table>
+    <tr><th>Qué</th><th>Dónde</th></tr>
+    <tr><td>Tus ajustes</td><td><code>glassdock.ini</code> en la carpeta de datos de la app (<code>%LOCALAPPDATA%\GlassDock</code>; en la versión de Microsoft Store, Windows la guarda dentro de la carpeta privada del paquete)</td></tr>
+    <tr><td>Tu licencia Pro</td><td><code>licencia.bin</code> en la misma carpeta, cifrada con la protección de datos de Windows (solo tu usuario puede leerla)</td></tr>
+    <tr><td>Preferencias y recuento del lanzador</td><td>Registro de Windows: <code>HKEY_CURRENT_USER\Software\GlassDock</code></td></tr>
+    <tr><td>Registro de errores</td><td><code>Documentos\GlassDock\registro.txt</code> (máx. 256 KB). Nunca incluye tu clave de licencia.</td></tr>
+    <tr><td>Registro de cierres inesperados</td><td><code>fallos.txt</code> en la carpeta de datos de la app, solo si GlassDock se cierra por un error (fecha y código del error).</td></tr>
+    <tr><td>Informe de diagnóstico</td><td><code>diagnostico.txt</code>, solo si lo pides desde el menú del icono de la bandeja. Se queda en tu PC: si lo envías a soporte, eres tú quien decide hacerlo.</td></tr>
+  </table>
+
+  <h2>7. Cómo borrar todo</h2>
+  <ol>
+    <li>Si tienes Pro, desactiva la licencia en Ajustes → Licencia (libera el equipo en Polar).</li>
+    <li>Desinstala GlassDock desde Configuración → Aplicaciones. En la versión de Microsoft Store, Windows borra con ella sus ajustes y su licencia.</li>
+    <li>Borra la carpeta <code>Documentos\GlassDock</code> si existe.</li>
+  </ol>
+
+  <h2>8. Este sitio web</h2>
+  <p>Este sitio no usa cookies, analítica ni fuentes o scripts de terceros. Solo guarda en tu navegador el idioma que elegiste. El servicio que aloja el sitio puede registrar datos técnicos de las visitas (como la dirección IP) según su propia política.</p>
+
+  <h2>9. Menores</h2>
+  <p>GlassDock no está dirigido a menores de 13 años y no recopila datos de nadie a sabiendas.</p>
+
+  <h2>10. Cambios</h2>
+  <p>Si esta política cambia, publicaremos la nueva versión en esta página con su fecha de actualización.</p>
+</article>
+
+<!-- ======================= ENGLISH ======================= -->
+<article data-l="en">
+  <h1>Privacy policy</h1>
+  <p class="fecha">Last updated: December 3, 2026</p>
+
+  <div class="tarjeta resumen">
+    <strong>In short:</strong> GlassDock has no accounts, no ads and no telemetry, and it does not collect personal data. Everything it does with your screen and your music happens on your PC and never leaves it. It only goes online when you activate or deactivate a GlassDock Pro key.
+  </div>
+
+  <h2>1. Who is responsible</h2>
+  <p>GlassDock is an independently developed Windows app. For any privacy question, write to <a href="mailto:support.lexoux@gmail.com">support.lexoux@gmail.com</a>.</p>
+
+  <h2>2. What GlassDock does NOT do</h2>
+  <ul>
+    <li>It does not ask you to create an account or sign in.</li>
+    <li>It shows no ads and uses no advertising or analytics services.</li>
+    <li>It does not send usage statistics, crash reports or screenshots to any server.</li>
+    <li>It does not sell or share data with third parties.</li>
+  </ul>
+
+  <h2>3. Activating GlassDock Pro (the only network connection)</h2>
+  <p>When you activate or deactivate a license key, GlassDock connects over HTTPS to <code>api.polar.sh</code>, the <a href="https://polar.sh">Polar</a> service that manages licenses. It sends:</p>
+  <table>
+    <tr><th>Data</th><th>Purpose</th></tr>
+    <tr><td>The license key you entered</td><td>Check that it is valid.</td></tr>
+    <tr><td>GlassDock's identifier at Polar</td><td>Tell which product the key belongs to.</td></tr>
+    <tr><td>Your PC's name (max. 40 characters)</td><td>Label the activation so you can recognize and free your devices (a key works on up to 3).</td></tr>
+    <tr><td>The activation identifier (deactivation only)</td><td>Free that device.</td></tr>
+  </table>
+  <p>As with any internet connection, Polar also receives your IP address. Polar's handling of this data is governed by its <a href="https://polar.sh/legal/privacy-policy">privacy policy</a>.</p>
+
+  <h2>4. Buying Pro</h2>
+  <p>The "Buy" button opens Polar's checkout page in your browser; Polar acts as the merchant of record. Polar and its payment processor receive the purchase details (email, country, payment method) under their own policies. GlassDock never sees or stores your payment details. The link may include a tag such as <code>reference_id=probar-ambiente</code>, which only tells which feature "Buy" was clicked from.</p>
+
+  <h2>5. What is processed only on your PC</h2>
+  <ul>
+    <li><strong>Screen image:</strong> the glass, blur, flashlight and ambient-light effects copy into memory the part of the screen behind the taskbar (or, for ambient light, the video you are watching) to compute colors. These images are never written to disk or sent anywhere, and are discarded right away.</li>
+    <li><strong>Music:</strong> the music pill and ambient light read from Windows the title, artist, cover art and playback state of what you are listening to or watching. This is used only for display and never leaves your PC.</li>
+    <li><strong>Launcher:</strong> it searches the Start menu apps and your Windows recent files, and counts how often you open each app to rank results. That count is stored on your PC.</li>
+    <li><strong>Live wallpaper:</strong> if you use Wallpaper Engine, GlassDock checks whether it is running and samples the dominant screen color.</li>
+  </ul>
+
+  <h2>6. Files GlassDock stores on your PC</h2>
+  <table>
+    <tr><th>What</th><th>Where</th></tr>
+    <tr><td>Your settings</td><td><code>glassdock.ini</code> in the app data folder (<code>%LOCALAPPDATA%\GlassDock</code>; in the Microsoft Store version, Windows keeps it inside the package's private folder)</td></tr>
+    <tr><td>Your Pro license</td><td><code>licencia.bin</code> in the same folder, encrypted with Windows data protection (only your user can read it)</td></tr>
+    <tr><td>Launcher preferences and counts</td><td>Windows registry: <code>HKEY_CURRENT_USER\Software\GlassDock</code></td></tr>
+    <tr><td>Error log</td><td><code>Documents\GlassDock\registro.txt</code> (max. 256 KB). It never contains your license key.</td></tr>
+    <tr><td>Crash log</td><td><code>fallos.txt</code> in the app data folder, only if GlassDock closes because of an error (date and error code).</td></tr>
+    <tr><td>Diagnostic report</td><td><code>diagnostico.txt</code>, only if you ask for it from the tray icon menu. It stays on your PC: sending it to support is your choice.</td></tr>
+  </table>
+
+  <h2>7. How to delete everything</h2>
+  <ol>
+    <li>If you have Pro, deactivate the license in Settings → License (this frees the device at Polar).</li>
+    <li>Uninstall GlassDock from Settings → Apps. In the Microsoft Store version, Windows removes its settings and license with it.</li>
+    <li>Delete the <code>Documents\GlassDock</code> folder if it exists.</li>
+  </ol>
+
+  <h2>8. This website</h2>
+  <p>This site uses no cookies, analytics, or third-party fonts or scripts. It only stores your chosen language in your browser. The service hosting this site may log technical visit data (such as IP addresses) under its own policy.</p>
+
+  <h2>9. Children</h2>
+  <p>GlassDock is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+
+  <h2>10. Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with its update date.</p>
+</article>
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <span>© 2026 GlassDock</span>
+    <nav>
+      <a href="./"><span data-l="es">Inicio</span><span data-l="en">Home</span></a>
+      <a href="mailto:support.lexoux@gmail.com"><span data-l="es">Soporte</span><span data-l="en">Support</span></a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

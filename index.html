@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="GlassDock — Tu barra de tareas, hecha de cristal" data-en="GlassDock — Your taskbar, made of glass">GlassDock — Tu barra de tareas, hecha de cristal</title>
+<meta name="description" content="GlassDock: cristal, Aero, linterna y luz ambiental para la barra de tareas de Windows 11. Ligero, sin servicios. / Glass, Aero, flashlight and ambient light for the Windows 11 taskbar.">
+<meta property="og:title" content="GlassDock">
+<meta property="og:description" content="Your Windows taskbar, made of glass. / Tu barra de tareas, hecha de cristal.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<script src="sitio.js" defer></script>
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="marca" href="./"><img src="logo.svg" alt="">GlassDock</a>
+    <nav class="nav">
+      <a href="#estilos"><span data-l="es">Estilos</span><span data-l="en">Styles</span></a>
+      <a href="#pro">Pro</a>
+      <a href="#precio"><span data-l="es">Precio</span><span data-l="en">Pricing</span></a>
+      <a href="#preguntas"><span data-l="es">Preguntas</span><span data-l="en">FAQ</span></a>
+    </nav>
+    <div class="idioma" role="group" aria-label="Idioma / Language">
+      <button type="button" data-idioma="es" aria-pressed="true">ES</button>
+      <button type="button" data-idioma="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="portada envoltura">
+    <h1>
+      <span data-l="es">Tu barra de tareas,<br><em>hecha de cristal.</em></span>
+      <span data-l="en">Your taskbar,<br><em>made of glass.</em></span>
+    </h1>
+    <p class="sub">
+      <span data-l="es">Aero, cristal, linterna y luz ambiental para la barra de Windows&nbsp;11. Menos de 10&nbsp;MB de memoria, sin servicios y sin tocar el código de Windows.</span>
+      <span data-l="en">Aero, glass, flashlight and ambient light for the Windows&nbsp;11 taskbar. Under 10&nbsp;MB of memory, no services, and no tampering with Windows code.</span>
+    </p>
+    <div class="acciones">
+      <a class="boton boton-pri" aria-disabled="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+        <span data-l="es">Gratis en Microsoft Store · muy pronto</span>
+        <span data-l="en">Free on Microsoft Store · coming soon</span>
+      </a>
+      <a class="boton boton-sec" href="https://buy.polar.sh/polar_cl_RTTBM5ZXGl7iobJUGkYswk3TgE1xsxVDyGC0t2p0fjm?reference_id=web">
+        <span data-l="es">Pro de por vida · 6,99&nbsp;USD</span>
+        <span data-l="en">Lifetime Pro · USD&nbsp;6.99</span>
+      </a>
+    </div>
+    <p class="nota">
+      <span data-l="es">Para Windows 11 · Español e inglés · Pago único, sin suscripción</span>
+      <span data-l="en">For Windows 11 · English and Spanish · One-time payment, no subscription</span>
+    </p>
+
+    <div class="demo">
+      <div class="modos" role="group" aria-label="Estilo de la barra / Taskbar style">
+        <button type="button" data-modo="aero" aria-pressed="true">Aero</button>
+        <button type="button" data-modo="cristal" aria-pressed="false"><span data-l="es">Cristal</span><span data-l="en">Glass</span></button>
+        <button type="button" data-modo="linterna" aria-pressed="false"><span data-l="es">Linterna</span><span data-l="en">Flashlight</span></button>
+        <button type="button" data-modo="ambiente" aria-pressed="false"><span data-l="es">Luz ambiental</span><span data-l="en">Ambient light</span> <span class="pro-chip">PRO</span></button>
+        <button type="button" data-modo="clasico" aria-pressed="false"><span data-l="es">Clásico</span><span data-l="en">Classic</span></button>
+      </div>
+      <p class="pista" aria-live="polite">
+        <span data-modo="aero"><span data-l="es">Vidrio con brillo y halo tras los iconos, como en Windows 7.</span><span data-l="en">Glossy glass with a glow behind the icons, like Windows 7.</span></span>
+        <span data-modo="cristal" hidden><span data-l="es">Transparente y desenfocado: el fondo se ve a través de la barra.</span><span data-l="en">Clear and blurred: your wallpaper shows through the taskbar.</span></span>
+        <span data-modo="linterna" hidden><span data-l="es">Invisible hasta que te acercas. Mueve el mouse sobre la imagen.</span><span data-l="en">Invisible until you get close. Move your mouse over the picture.</span></span>
+        <span data-modo="ambiente" hidden><span data-l="es">La barra brilla con los colores del video que estás viendo.</span><span data-l="en">The taskbar glows with the colors of the video you are watching.</span></span>
+        <span data-modo="clasico" hidden><span data-l="es">La barra de siempre, por si un día la extrañas.</span><span data-l="en">The taskbar you know, for the days you miss it.</span></span>
+      </p>
+      <div class="escritorio" data-modo="aero" role="img" aria-label="Demostración de la barra de tareas / Taskbar demo">
+        <div class="iconos-esc" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="luz-esc" aria-hidden="true"></div>
+        <div class="video" aria-hidden="true"><div class="pelicula"></div><div class="play"></div></div>
+        <div class="barra" aria-hidden="true">
+          <div class="ambiente"></div>
+          <b></b><b></b><b></b><b></b><b></b><b></b>
+          <div class="reloj">8:28 p.&nbsp;m.<br>3/12/2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque envoltura" id="estilos">
+    <span class="etiqueta azul"><span data-l="es">Gratis</span><span data-l="en">Free</span></span>
+    <h2><span data-l="es">Todo lo esencial, gratis.</span><span data-l="en">Everything essential, free.</span></h2>
+    <p class="intro"><span data-l="es">Elige un estilo en el asistente del primer arranque y cámbialo cuando quieras desde el icono junto al reloj.</span><span data-l="en">Pick a style in the first-run wizard and change it any time from the icon next to the clock.</span></p>
+    <div class="rejilla">
+      <div class="tarjeta">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M6 10l3-5 3 5M14 9h5"/></svg></div>
+        <h3><span data-l="es">Cuatro estilos</span><span data-l="en">Four styles</span></h3>
+        <p><span data-l="es">Aero, Cristal, Linterna y Clásico, con temas de color y la opacidad a tu gusto.</span><span data-l="en">Aero, Glass, Flashlight and Classic, with color themes and adjustable opacity.</span></p>
+      </div>
+      <div class="tarjeta">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div>
+        <h3><span data-l="es">Linterna en el escritorio</span><span data-l="en">Desktop flashlight</span></h3>
+        <p><span data-l="es">Los iconos del escritorio se encienden al pasar el puntero.</span><span data-l="en">Desktop icons light up under your pointer.</span></p>
+      </div>
+      <div class="tarjeta">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div>
+        <h3><span data-l="es">Lanzador con calculadora</span><span data-l="en">Launcher with calculator</span></h3>
+        <p><span data-l="es">Busca y abre apps al instante, haz cuentas y abre tus archivos recientes con <kbd>Alt</kbd> + <kbd>Espacio</kbd>.</span><span data-l="en">Find and open apps instantly, do quick math and reach recent files with <kbd>Alt</kbd> + <kbd>Space</kbd>.</span></p>
+      </div>
+      <div class="tarjeta">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M8 21h8M7 11h2M15 11h2M11 9v4"/></svg></div>
+        <h3><span data-l="es">Modo juego</span><span data-l="en">Game mode</span></h3>
+        <p><span data-l="es">En pantalla completa o con "no molestar", los efectos se pausan solos.</span><span data-l="en">Effects pause on their own in full screen or Do Not Disturb.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque envoltura" id="pro">
+    <span class="etiqueta" style="color:#8a4fd6">GlassDock Pro</span>
+    <h2><span data-l="es">Un paso más allá. Pruébalo antes de pagar.</span><span data-l="en">One step further. Try it before you pay.</span></h2>
+    <p class="intro"><span data-l="es">Cada función Pro tiene un botón "Probar efecto" que la enciende unos minutos, sin clave y sin cuenta.</span><span data-l="en">Every Pro feature has a "Try effect" button that turns it on for a few minutes, no key and no account.</span></p>
+    <div class="rejilla">
+      <div class="tarjeta">
+        <div class="ico pro"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="11" rx="2"/><path d="M4 20h16M7 17.5h10"/></svg></div>
+        <h3><span data-l="es">Luz ambiental</span><span data-l="en">Ambient light</span></h3>
+        <p><span data-l="es">La barra toma los colores del video que estás viendo y se funde con el navegador.</span><span data-l="en">The taskbar picks up the colors of the video you are watching and blends into your browser.</span></p>
+      </div>
+      <div class="tarjeta">
+        <div class="ico pro"><svg viewBox="0 0 24 24"><rect x="3" y="15" width="18" height="5" rx="2.5"/><circle cx="8" cy="17.5" r=".6"/><circle cx="12" cy="17.5" r=".6"/><circle cx="16" cy="17.5" r=".6"/></svg></div>
+        <h3><span data-l="es">Dock flotante</span><span data-l="en">Floating dock</span></h3>
+        <p><span data-l="es">Píldoras de cristal redondeadas tras los iconos de la barra.</span><span data-l="en">Rounded glass pills behind your taskbar icons.</span></p>
+      </div>
+      <div class="tarjeta">
+        <div class="ico pro"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="13" rx="2"/><path d="M2 3h4M18 3h4M2 21h4M18 21h4"/></svg></div>
+        <h3><span data-l="es">Ventana activa y concentración</span><span data-l="en">Active window &amp; focus</span></h3>
+        <p><span data-l="es">Borde de cristal en la ventana con foco y el resto atenuado cuando necesitas concentrarte.</span><span data-l="en">A glass edge around the focused window, and everything else dimmed when you need to focus.</span></p>
+      </div>
+      <div class="tarjeta">
+        <div class="ico pro"><svg viewBox="0 0 24 24"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg></div>
+        <h3><span data-l="es">Píldora de música</span><span data-l="en">Music pill</span></h3>
+        <p><span data-l="es">Carátula y controles flotando sobre la barra mientras escuchas.</span><span data-l="en">Album art and controls floating above the taskbar while you listen.</span></p>
+      </div>
+      <div class="tarjeta">
+        <div class="ico pro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18"/><path d="M12 7l3 3-3 3"/></svg></div>
+        <h3><span data-l="es">Temas premium y día/noche</span><span data-l="en">Premium themes &amp; day/night</span></h3>
+        <p><span data-l="es">Frutiger, Neón y más; cambian solos según la hora. Comparte tu estilo en un archivo.</span><span data-l="en">Frutiger, Neon and more, switching by time of day. Share your style as a file.</span></p>
+      </div>
+      <div class="tarjeta">
+        <div class="ico pro"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></div>
+        <h3><span data-l="es">Fondo animado y tecla Windows</span><span data-l="en">Live wallpaper &amp; Windows key</span></h3>
+        <p><span data-l="es">El cristal toma el color de tu fondo de Wallpaper Engine, y la tecla Windows puede abrir el lanzador.</span><span data-l="en">Glass follows your Wallpaper Engine colors, and the Windows key can open the launcher.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque envoltura">
+    <span class="etiqueta azul"><span data-l="es">Ligero de verdad</span><span data-l="en">Truly lightweight</span></span>
+    <h2><span data-l="es">Hecho para no notarse.</span><span data-l="en">Built to stay out of your way.</span></h2>
+    <p class="intro"><span data-l="es">Escrito en C sin dependencias. Medido en un monitor 3440×1440.</span><span data-l="en">Written in C with no dependencies. Measured on a 3440×1440 display.</span></p>
+    <div class="cifras">
+      <div class="tarjeta cifra"><strong>&lt; 10&nbsp;MB</strong><span data-l="es">de memoria en uso</span><span data-l="en">of memory in use</span></div>
+      <div class="tarjeta cifra"><strong>≈ 0&nbsp;%</strong><span data-l="es">de CPU en reposo</span><span data-l="en">CPU when idle</span></div>
+      <div class="tarjeta cifra"><strong>0</strong><span data-l="es">servicios instalados</span><span data-l="en">services installed</span></div>
+      <div class="tarjeta cifra"><strong>0</strong><span data-l="es">DLL inyectadas en Windows</span><span data-l="en">DLLs injected into Windows</span></div>
+    </div>
+  </section>
+
+  <section class="bloque envoltura" id="precio">
+    <span class="etiqueta azul"><span data-l="es">Precio</span><span data-l="en">Pricing</span></span>
+    <h2><span data-l="es">Gratis para siempre. Pro, una sola vez.</span><span data-l="en">Free forever. Pro, just once.</span></h2>
+    <p class="intro"><span data-l="es">Sin suscripciones, sin cuentas y sin anuncios.</span><span data-l="en">No subscriptions, no accounts, no ads.</span></p>
+    <div class="precios">
+      <div class="tarjeta plan">
+        <h3><span data-l="es">Gratis</span><span data-l="en">Free</span></h3>
+        <div class="precio">0&nbsp;<small>USD</small></div>
+        <ul>
+          <li><span data-l="es">Aero, Cristal, Linterna y Clásico</span><span data-l="en">Aero, Glass, Flashlight and Classic</span></li>
+          <li><span data-l="es">Linterna del escritorio</span><span data-l="en">Desktop flashlight</span></li>
+          <li><span data-l="es">Lanzador con calculadora</span><span data-l="en">Launcher with calculator</span></li>
+          <li><span data-l="es">Modo juego y botón de pánico</span><span data-l="en">Game mode and panic button</span></li>
+        </ul>
+        <a class="boton boton-sec" aria-disabled="true"><span data-l="es">Microsoft Store · muy pronto</span><span data-l="en">Microsoft Store · coming soon</span></a>
+      </div>
+      <div class="tarjeta plan destacado">
+        <h3>Pro <span class="pro-chip"><span data-l="es">DE POR VIDA</span><span data-l="en">LIFETIME</span></span></h3>
+        <div class="precio"><span data-l="es">6,99</span><span data-l="en">6.99</span>&nbsp;<small>USD</small></div>
+        <ul>
+          <li><span data-l="es">Todo lo de Gratis</span><span data-l="en">Everything in Free</span></li>
+          <li><span data-l="es">Luz ambiental, dock flotante, ventana activa, concentración</span><span data-l="en">Ambient light, floating dock, active window, focus mode</span></li>
+          <li><span data-l="es">Píldora de música, temas premium, día/noche</span><span data-l="en">Music pill, premium themes, day/night</span></li>
+          <li><span data-l="es">Úsalo en todos tus PCs (hasta 3)</span><span data-l="en">Use it on all your PCs (up to 3)</span></li>
+        </ul>
+        <a class="boton boton-pri" href="https://buy.polar.sh/polar_cl_RTTBM5ZXGl7iobJUGkYswk3TgE1xsxVDyGC0t2p0fjm?reference_id=web"><span data-l="es">Comprar Pro</span><span data-l="en">Buy Pro</span></a>
+      </div>
+    </div>
+    <p class="nota" style="text-align:left">
+      <span data-l="es">El pago lo procesa <a href="https://polar.sh">Polar</a>, que actúa como vendedor y calcula los impuestos de tu país. Recibes la clave por correo al instante.</span>
+      <span data-l="en">Payment is handled by <a href="https://polar.sh">Polar</a>, the merchant of record, which applies your local taxes. Your key arrives by email right away.</span>
+    </p>
+  </section>
+
+  <section class="bloque envoltura" id="preguntas">
+    <span class="etiqueta azul"><span data-l="es">Preguntas</span><span data-l="en">FAQ</span></span>
+    <h2><span data-l="es">Preguntas frecuentes</span><span data-l="en">Frequently asked questions</span></h2>
+    <div class="preguntas">
+      <details>
+        <summary><span data-l="es">¿Es seguro para mi Windows?</span><span data-l="en">Is it safe for my Windows?</span></summary>
+        <p><span data-l="es">GlassDock es una app de escritorio normal: no inyecta código en Explorer ni en otros programas, no instala servicios ni controladores, y al cerrarse deja la barra exactamente como estaba. Se distribuye firmado a través de Microsoft Store.</span><span data-l="en">GlassDock is a regular desktop app: it does not inject code into Explorer or other programs, installs no services or drivers, and leaves the taskbar exactly as it was when it closes. It is distributed signed through the Microsoft Store.</span></p>
+      </details>
+      <details>
+        <summary><span data-l="es">¿Y si algo se ve mal?</span><span data-l="en">What if something looks wrong?</span></summary>
+        <p><span data-l="es">Pulsa <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd> en cualquier momento y la barra vuelve a la normalidad. También puedes usar "GlassDock — Restaurar barra" en el menú Inicio.</span><span data-l="en">Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd> at any time and the taskbar goes back to normal. You can also use "GlassDock — Restore taskbar" in the Start menu.</span></p>
+      </details>
+      <details>
+        <summary><span data-l="es">¿Cómo activo Pro?</span><span data-l="en">How do I activate Pro?</span></summary>
+        <p><span data-l="es">Compra Pro, copia la clave que te llega por correo y pégala en Ajustes de GlassDock → Licencia. GlassDock solo se conecta a internet para activar o desactivar la clave.</span><span data-l="en">Buy Pro, copy the key from your email and paste it in GlassDock Settings → License. GlassDock only goes online to activate or deactivate your key.</span></p>
+      </details>
+      <details>
+        <summary><span data-l="es">¿En cuántos PCs puedo usar mi clave?</span><span data-l="en">How many PCs can I use my key on?</span></summary>
+        <p><span data-l="es">Una compra es una licencia personal: úsala en todos tus PCs, hasta 3 a la vez (por ejemplo, el de escritorio y el portátil). Si cambias de PC, desactívala en Ajustes y actívala en el nuevo.</span><span data-l="en">One purchase is a personal license: use it on all your PCs, up to 3 at a time (for example, your desktop and your laptop). If you switch PCs, deactivate it in Settings and activate it on the new one.</span></p>
+      </details>
+      <details>
+        <summary><span data-l="es">¿Funciona con juegos?</span><span data-l="en">Does it work with games?</span></summary>
+        <p><span data-l="es">Sí. El modo juego detecta la pantalla completa y pausa todos los efectos hasta que sales, para que no pierdas rendimiento.</span><span data-l="en">Yes. Game mode detects full screen and pauses every effect until you leave, so you don't lose performance.</span></p>
+      </details>
+      <details>
+        <summary><span data-l="es">¿Qué versión de Windows necesito?</span><span data-l="en">Which Windows version do I need?</span></summary>
+        <p><span data-l="es">GlassDock está diseñado y probado en Windows 11.</span><span data-l="en">GlassDock is designed and tested for Windows 11.</span></p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <span>© 2026 GlassDock</span>
+    <span><span data-l="es">No está afiliado a Microsoft.</span><span data-l="en">Not affiliated with Microsoft.</span></span>
+    <nav>
+      <a href="privacidad.html"><span data-l="es">Privacidad</span><span data-l="en">Privacy</span></a>
+      <a href="mailto:support.lexoux@gmail.com"><span data-l="es">Soporte</span><span data-l="en">Support</span></a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
